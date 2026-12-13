@@ -2,6 +2,8 @@
 
 First-year **Computer Engineering and Digital Technology (CEDT)** student at **Chulalongkorn University**, Bangkok. I like building things that move, see or play: robots, computer vision and games.
 
+🔎 **Portfolio:** [natthawat-17.github.io](https://natthawat-17.github.io), my projects as a detective's case files.
+
 ## Projects
 
 | Project | What it is | Built with |
